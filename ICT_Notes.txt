@@ -1,5 +1,8 @@
 Cloud Computing: Cloud computing lets us use services like storage and software over the internet without having to manage our own servers.
+Example: I use Google Drive to save my class notes online.
 
 Operating System: An operating system manages the hardware of a computer and allows us to run different programs on it.
+Example: I use Windows on my laptop to open apps and manage files.
 
 Computer Networks: A computer network connects devices so they can communicate and share data with each other.
+Example: My laptop and phone connect to the same Wi-Fi network at home.
