@@ -1,0 +1,5 @@
+Cloud Computing: Cloud computing lets us use services like storage and software over the internet without having to manage our own servers.
+
+Operating System: An operating system manages the hardware of a computer and allows us to run different programs on it.
+
+Computer Networks: A computer network connects devices so they can communicate and share data with each other.
